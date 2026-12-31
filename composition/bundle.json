@@ -1,0 +1,31 @@
+{
+  "format": "composition-bundle-1",
+  "version": 1,
+  "compositionRoot": "sha256-4900a456f8ca9acc6d2dea985037c7284c4de9cbddf655e5d00ed4a3febf183a",
+  "host": {
+    "path": "host.knolo",
+    "sha256": "sha256-59e99ceba52ca7a1cec8ec64ed5229bf251d78ad0f2213d8ba6619c4ae953956"
+  },
+  "members": [
+    {
+      "alias": "x402-protocol",
+      "kind": "v5-image",
+      "path": "members/x402-protocol.knolo",
+      "sha256": "sha256-933b801cc9dafe71ec277e7ec93eb83ced894030e50a00d9125527b23f2bab9e"
+    }
+  ],
+  "files": [
+    {
+      "path": "composition.json",
+      "sha256": "sha256-2aae5c4e382de8b9c148ff67960191f9bfa3af0fdbe457e121f54ba9b17ceac9"
+    },
+    {
+      "path": "host.knolo",
+      "sha256": "sha256-59e99ceba52ca7a1cec8ec64ed5229bf251d78ad0f2213d8ba6619c4ae953956"
+    },
+    {
+      "path": "members/x402-protocol.knolo",
+      "sha256": "sha256-933b801cc9dafe71ec277e7ec93eb83ced894030e50a00d9125527b23f2bab9e"
+    }
+  ]
+}

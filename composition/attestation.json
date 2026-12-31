@@ -1,0 +1,11 @@
+{
+  "format": "composition-attestation-1",
+  "version": 1,
+  "attestationRoot": "sha256-d87f449be85deaa5b6ee453d18967d2e00489457394e1cf842f67268f731ada1",
+  "compositionRoot": "sha256-4900a456f8ca9acc6d2dea985037c7284c4de9cbddf655e5d00ed4a3febf183a",
+  "subject": {
+    "kind": "composition",
+    "compositionRoot": "sha256-4900a456f8ca9acc6d2dea985037c7284c4de9cbddf655e5d00ed4a3febf183a"
+  },
+  "statement": "cited"
+}

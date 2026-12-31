@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "scopes": {
+    "skills": {
+      "sha256": "933b801cc9dafe71ec277e7ec93eb83ced894030e50a00d9125527b23f2bab9e",
+      "stateRoot": "sha256-d84ca3c09c6461df7607b01d55340c0e66a7342efc004296f40378bb596c6e5a",
+      "builtAt": "2026-12-30T10:34:08.284Z",
+      "sourceDigest": "eaec5a45b2a429888a0969383c50f069239e3ca07fc2b8d0d25aedc5ba776cf5"
+    },
+    "agent-security-guardrails": {
+      "sha256": "59e99ceba52ca7a1cec8ec64ed5229bf251d78ad0f2213d8ba6619c4ae953956",
+      "stateRoot": "sha256-f46fc97fe14fede13023e1d807438044c255217aeed9ac8c5539f59a7894af8a",
+      "builtAt": "2026-12-31T16:59:04.847Z",
+      "sourceDigest": "5e3732d39c9aab50c6ad68cfdb78b1f105cf0a2d92d5208d74b32851220dd558"
+    }
+  },
+  "skipped": []
+}
